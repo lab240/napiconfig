@@ -1,4 +1,4 @@
-# NapiConfig для Armbian, Debian и Ubuntu
+# NapiConfig для Armbian, Debian, Ubuntu и NapiLinux
 
 NapiConfig — веб-конфигуратор для промышленных и лабораторных устройств сбора данных. Раньше он
 работал только в составе Napi Linux, теперь ставится одним пакетом на Armbian, Debian и Ubuntu:
