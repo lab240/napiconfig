@@ -1,12 +1,12 @@
 # NapiConfig для Armbian, Debian, Ubuntu и NapiLinux
 
 NapiConfig — веб-конфигуратор для промышленных и лабораторных устройств сбора данных. Раньше он
-работал только в составе Napi Linux, теперь ставится одним пакетом на Armbian, Debian и Ubuntu:
+работал только в составе NapiLinux, теперь ставится одним пакетом на Armbian, Debian и Ubuntu:
 подключить репозиторий repo.napilab.ru и выполнить `apt install napiconfig`. Любая плата или
 сервер с этими системами превращается в контроллер опроса датчиков с веб-интерфейсом.
 
-> Пользуетесь **Napi Linux**? Там NapiConfig уже встроен, ничего ставить не нужно — см. раздел
-> [NapiConfig в Napi Linux](#napiconfig-в-napi-linux).
+> Пользуетесь **NapiLinux**? Там NapiConfig уже встроен, ничего ставить не нужно — см. раздел
+> [NapiConfig в NapiLinux](#napiconfig-в-napilinux).
 
 ## Установка на arm64 и x86_64
 
@@ -207,7 +207,7 @@ NapiConfig переезжает на 8099, порты 80/443 освобожда�
 - **Шлюзы Modbus и эмулятор** (mbusd, mbusgw-t2r, modbus-slave) — ставятся выключенными и
   включаются со страниц интерфейса.
 
-## Чем отличается от Napi Linux
+## Чем отличается от NapiLinux
 
 - Порт 8099 вместо 443.
 - Страница обновления прошивки на Armbian и Ubuntu скрыта: система обновляется через `apt`.
@@ -216,17 +216,17 @@ NapiConfig переезжает на 8099, порты 80/443 освобожда�
   Автоматического отката при ошибке пока нет: неверный адрес может отрезать доступ к
   устройству, поэтому менять сеть удалённо стоит осторожно.
 
-## NapiConfig в Napi Linux
+## NapiConfig в NapiLinux
 
-В Napi Linux — нашей собственной системе для плат NAPI — NapiConfig встроен и работает сразу
+В NapiLinux — нашей собственной системе для плат NAPI — NapiConfig встроен и работает сразу
 после прошивки, на стандартном порту 443, вместе со страницей обновления прошивки. Ставить
 пакет из этой статьи там не нужно.
 
-- [napilinux.ru](https://napilinux.ru/) — сайт Napi Linux
+- [napilinux.ru](https://napilinux.ru/) — сайт NapiLinux
 - [NapiConfig: обзор и вход](https://napilinux.ru/napiconfig/)
 - [NapiConfig: первый запуск](https://napilinux.ru/docs/enable-web)
-- [Загрузка и прошивка Napi Linux](https://napilinux.ru/downloads)
-- [Документация Napi Linux](https://napilinux.ru/docs/)
+- [Загрузка и прошивка NapiLinux](https://napilinux.ru/downloads)
+- [Документация NapiLinux](https://napilinux.ru/docs/)
 - [NapiConfig включён в реестр российского ПО](https://napilinux.ru/blog/napiconfig-reestr)
 
 ## Исходный код
