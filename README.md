@@ -227,8 +227,15 @@ NapiConfig переезжает на 8099, порты 80/443 освобожда�
 - [Документация Napi Linux](https://napilinux.ru/docs/)
 - [NapiConfig включён в реестр российского ПО](https://napilinux.ru/blog/napiconfig-reestr)
 
+## Исходный код
+
+NapiConfig — открытый проект, исходники на GitLab:
+
+- [napi-api](https://gitlab.nnz-ipc.net/pub/napilinux/napi-api) — бэкенд (FastAPI, Python)
+- [napi-ui](https://gitlab.nnz-ipc.net/pub/napilinux/napi-ui) — веб-интерфейс (Vue)
+- [napiconfig-make-deb](https://github.com/lab240/napiconfig-make-deb) — сборка deb-пакета из них
+
 ## Ссылки
 
 - Репозиторий пакетов: [repo.napilab.ru](https://repo.napilab.ru/)
-- Сборка пакета napiconfig: [lab240/napiconfig-make-deb](https://github.com/lab240/napiconfig-make-deb)
 - Вопросы и ошибки: [issues этого репозитория](https://github.com/lab240/napiconfig/issues)
