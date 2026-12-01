@@ -5,6 +5,9 @@ NapiConfig — веб-конфигуратор для промышленных �
 подключить репозиторий repo.napilab.ru и выполнить `apt install napiconfig`. Любая плата или
 сервер с этими системами превращается в контроллер опроса датчиков с веб-интерфейсом.
 
+NapiConfig создан командой **NapiLab** и развивается при поддержке проекта **Napi** —
+[www.napiworld.ru](https://www.napiworld.ru/).
+
 > Пользуетесь **NapiLinux**? Там NapiConfig уже встроен, ничего ставить не нужно — см. раздел
 > [NapiConfig в NapiLinux](#napiconfig-в-napilinux).
 
@@ -237,7 +240,13 @@ NapiConfig — открытый проект, исходники на GitLab:
 - [napi-ui](https://gitlab.nnz-ipc.net/pub/napilinux/napi-ui) — веб-интерфейс (Vue)
 - [napiconfig-make-deb](https://github.com/lab240/napiconfig-make-deb) — сборка deb-пакета из них
 
+## Авторы
+
+NapiConfig создан командой **NapiLab**. Разработку спонсируют команда NapiLab и проект **Napi** —
+[www.napiworld.ru](https://www.napiworld.ru/).
+
 ## Ссылки
 
+- Проект Napi: [www.napiworld.ru](https://www.napiworld.ru/)
 - Репозиторий пакетов: [repo.napilab.ru](https://repo.napilab.ru/)
 - Вопросы и ошибки: [issues этого репозитория](https://github.com/lab240/napiconfig/issues)
